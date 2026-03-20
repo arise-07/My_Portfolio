@@ -1,0 +1,7 @@
+{
+  "name": "shane-hicks-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website",
+  "private": true,
+  "keywords": ["portfolio", "frontend"]
+}
